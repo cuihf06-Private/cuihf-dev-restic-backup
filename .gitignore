@@ -1,0 +1,10 @@
+.backup_lock
+.restic_password
+backup.log
+restic
+restic-repo/
+
+# Local editor and OS files
+.DS_Store
+*.swp
+*~

@@ -1,0 +1,15 @@
+[Unit]
+Description=Restic Backup Continuous Mount Service for cuihf_Dev
+After=network.target
+
+[Service]
+Type=simple
+User=cuihfbackup
+Group=cuihfbackup
+ExecStart=/data2/BackupAgainstAIYOLO/cuihf_Dev/restic-mount.sh
+ExecStop=/usr/bin/fusermount -u /data1/Backup/restic_cuihf_Dev
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
